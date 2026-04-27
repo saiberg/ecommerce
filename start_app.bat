@@ -1,0 +1,13 @@
+@echo off
+echo Starting Ecommerce Backend...
+start "Ecommerce Backend" cmd /k "cd server && node index.js"
+
+echo Starting Ecommerce Frontend...
+start "Ecommerce Frontend" cmd /k "npm run dev"
+
+echo Application launching...
+echo Backend running on http://localhost:3000
+echo Frontend running on http://localhost:5173
+echo.
+echo Please wait for the browser to open...
+pause

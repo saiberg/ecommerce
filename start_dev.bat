@@ -1,0 +1,6 @@
+@echo off
+SET "PATH=%PATH%;C:\Program Files\nodejs"
+echo Starting Backend Server...
+start "E-commerce Backend API" cmd /c "cd server && npm start"
+echo Starting Frontend Development Server...
+npm run dev
